@@ -1,0 +1,3 @@
+D:\Kuliah - Semester 3\Grafika Komputer\Project\rektoratunesa\rektoratunesa\x64\Debug\rektoratunesa.exe
+D:\Kuliah - Semester 3\Grafika Komputer\Project\Project_063_Romadhoni\rektoratunesa\rektoratunesa\x64\Debug\rektoratunesa.exe
+C:\Users\ASUS\Downloads\rektoratunesacpp-main\rektoratunesacpp-main\rektoratunesa\x64\Debug\rektorat.DF382696.Up2Date
